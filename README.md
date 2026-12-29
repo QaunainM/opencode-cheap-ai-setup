@@ -6,6 +6,8 @@ You no longer need a $100 or $200 monthly AI subscription to start building real
 
 In about five minutes, anyone can replace existing AI coding subscriptions — many of which lock you out the moment you use them too much — with one free desktop app (**OpenCode**) connected to **OpenScale**, an ultra-cheap LLM provider that lets you run frontier-grade, open-source, and uncensored (abliterated) AI models for up to 80% less than standard rates.
 
+![OpenCode + OpenScale cheap coding setup](setup-diagram.webp)
+
 ## Step 1: Install OpenCode Desktop
 
 Download the desktop installer for Windows or macOS from [opencode.ai](https://opencode.ai), run it, and open the OpenCode Desktop app.

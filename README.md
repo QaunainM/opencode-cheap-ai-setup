@@ -24,6 +24,7 @@ Create a file named `opencode.json` in your global OpenCode folder (create the f
 
 - **Windows:** `%USERPROFILE%\.config\opencode\opencode.json`
 - **macOS:** `~/.config/opencode/opencode.json`
+- `%USERPROFILE%` on Windows and `~` on Mac are just shortcuts for your main personal user folder—like `C:\Users\YourName` or `/Users/YourName`
 
 Paste the configuration below into `opencode.json`, replace `"YOUR_OPENSCALE_API_KEY"` with your actual key, and save the file:
 
